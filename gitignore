@@ -1,0 +1,11 @@
+# large model files and local MLflow store
+*.pt
+*.pth
+mlruns/**/artifacts/model/
+stage1_checkpoints/
+stage2_checkpoints/
+seed_models/
+# python
+__pycache__/
+.ipynb_checkpoints/
+.env

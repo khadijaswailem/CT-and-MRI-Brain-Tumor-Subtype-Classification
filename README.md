@@ -1,6 +1,7 @@
 # Brain Tumor Classification from Multimodal Medical Imaging (CT & MRI)
 
 CSAI 496: Selected Topics in AI, Fall 2026
+
 Team: Khadija Swailem (202301222) and Lama Nezar (202300869)
 
 This repository contains a two-stage, leakage-safe deep learning pipeline for brain tumor classification on the Kaggle Brain Tumor Multimodal Image (CT & MRI) dataset. Stage 1 separates Tumor from Healthy scans using CT and MRI together, and Stage 2 classifies Glioma, Meningioma and Pituitary tumors using MRI only. Every experiment is tracked in MLflow, the best model of each stage is registered in the MLflow Model Registry with the alias `champion`, and the champions are explained with LIME.
